@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "A futuristic Jarvis AI Assistant with local memory, voice interaction, and modular skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
